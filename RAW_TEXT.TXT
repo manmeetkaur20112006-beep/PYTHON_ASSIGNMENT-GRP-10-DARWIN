@@ -1,0 +1,4 @@
+Hello, this is a sample raw text file.
+We will use this file to test encryption and decryption.
+1234567890 !@#$%^&*()
+The quick brown Fox jumps over the lazy Dog.
